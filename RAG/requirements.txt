@@ -1,0 +1,13 @@
+
+# RAG with Streamlit
+streamlit
+pypdf
+sentence-transformers
+numpy
+google-genai
+# faiss-cpu
+
+# Home task
+# fastapi
+# uvicorn
+# python-multipart
